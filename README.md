@@ -15,9 +15,9 @@ The GitHub project page for the site: a single static page (`index.html`) that s
 - Home — https://ancientphilosophypath.com/
 - All tests — https://ancientphilosophypath.com/tests/
 
-## Sibling projects
+## Other projects by the same publisher
 
-Five English guides, written from primary sources, one subject each. They cross-link deliberately: a reader who arrives at one can find the others.
+Five English guides, one subject each. Listed here for readers; they are separate sites and are deliberately not cross-linked sitewide.
 
 | Site | What it covers | Domain |
 | --- | --- | --- |
