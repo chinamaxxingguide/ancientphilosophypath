@@ -12,8 +12,31 @@ The GitHub project page for the site: a single static page (`index.html`) that s
 
 ## Pages worth citing
 
-- Home — https://ancientphilosophypath.com/
-- All tests — https://ancientphilosophypath.com/tests/
+### The tests
+
+- **[Every test on the site](https://ancientphilosophypath.com/tests/)** — seven free tests and three tools: which philosopher you live like, what you do with luck, what you think a rule is for, moral alignment
+- **[The boundary test](https://ancientphilosophypath.com/tests/boundary/)** — where you draw the line between yours and not yours
+- **[The perseverance test](https://ancientphilosophypath.com/tests/perseverance/)** — what you do when the work stops paying
+- **[All twenty-four results](https://ancientphilosophypath.com/results/)** — every figure of the six-axis test, grouped by school, each with its archetype, its era and what that temperament actually costs
+- **[Aristotle](https://ancientphilosophypath.com/results/aristotle/)** — one result page
+- **[The ninety-six types](https://ancientphilosophypath.com/types/)** — twenty-four figures from the six-axis test, four settlements from the order test, ninety-six names and codes; [the fitted architect](https://ancientphilosophypath.com/types/fitted-architect/) as an example
+
+### The schools
+
+- **[All sixteen schools](https://ancientphilosophypath.com/schools/)** — Greek, Roman, Chinese and Indian: what each held, the three texts to read first, where the argument still runs, and what each page cannot prove
+- **[Stoic](https://ancientphilosophypath.com/schools/stoic/)** — the school everyone quotes and few read in full
+- **[Cynic](https://ancientphilosophypath.com/schools/cynic/)** — Diogenes as an argument, not a mascot
+
+### The places
+
+- **[The sanctuaries](https://ancientphilosophypath.com/sites/)** — where each school actually met: the [Athens Agora](https://ancientphilosophypath.com/sites/athens-agora/), the Academy, the Garden, the Painted Stoa
+- **[Five city walks](https://ancientphilosophypath.com/cities/)** — Athens, Rome, Alexandria, Luoyang, Qufu; 121 pages each at $39, the order of stops as the argument, and what each ground cannot prove
+
+### Questions
+
+- **[All answers](https://ancientphilosophypath.com/answers/)** — short, sourced answers to the questions people actually search
+- **[Is Stoicism a religion?](https://ancientphilosophypath.com/answers/is-stoicism-a-religion/)**
+- **[Is a philosophy personality test accurate?](https://ancientphilosophypath.com/answers/is-a-philosophy-personality-test-accurate/)** — what a six-axis test can and cannot tell you
 
 ## Other projects by the same publisher
 
